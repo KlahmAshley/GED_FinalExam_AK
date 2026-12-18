@@ -1,24 +1,48 @@
+using System.Collections.Generic;
 using System.Threading.Tasks;
+using TMPro;
 using UnityEngine;
-using UnityEngine.Rendering;
 
-public class FactoryManager : Singleton<FactoryManager>
+public class FactoryManager : Subject
 {
     private EnemyFactory enemyFactory;
 
+    public TMP_Text Counter;
     public float CurrentPoints;
-    //   public UI Text for laterz 
+
+    private Subscriber1 Subscriber1;
+    private Subscriber2 Subscriber2;
+    List<string> Achievements = new List<string>();
+
+
+    public bool IsObservedEventOn
+    {
+        get; private set;
+    }
+
+    private bool IsObserveEvent;
 
     private void Start()
     {
-        
+        CurrentPoints = 0f;
+        Counter.text = CurrentPoints.ToString();
+        StartObservation();
     }
 
-
-    private void Update()
+    public void TriggerNotify()
     {
-      
-}
+        NotifyObservers();
+
+        if (CurrentPoints >= 50)
+        {
+            Detach(Subscriber1);
+        }
+        if (CurrentPoints >= 100)
+        {
+            Detach(Subscriber2);
+        }
+    }
+  
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -49,8 +73,29 @@ public class FactoryManager : Singleton<FactoryManager>
             Debug.Log(CurrentPoints);
 
         }
+
+        Counter.text = CurrentPoints.ToString();
     }
 
+    private void StartObservation()
+    {
+        IsObserveEvent = true;
+
+        Subscriber1 = FindObjectOfType<Subscriber1>();
+        Attach(Subscriber1);
+
+        Subscriber2 = FindObjectOfType<Subscriber2>();
+        Attach(Subscriber2);
+    }
+
+    public void ToggleReact()
+    {
+        if (IsObservedEventOn)
+        {
+            IsObservedEventOn = !IsObservedEventOn;
+        }
+        NotifyObservers();
+    }
 
 }
 
