@@ -2,14 +2,14 @@ using UnityEngine;
 
 public class Subscriber1 : Observer
 {
-    private FactoryManager OC;
+    private SImpelPoints OC;
     private bool IsObservedEventOn;
 
 
 
     private void Start()
     {
-        OC = FindObjectOfType<FactoryManager>();
+        OC = FindObjectOfType<SImpelPoints>();
     }
     private void Update()
     {

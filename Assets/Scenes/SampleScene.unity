@@ -336,9 +336,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 413480553}
-  - component: {fileID: 413480552}
   - component: {fileID: 413480551}
   - component: {fileID: 413480550}
+  - component: {fileID: 413480554}
   m_Layer: 0
   m_Name: Manager
   m_TagString: Untagged
@@ -370,20 +370,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1579b655264b8e54db86a0502acdbfb9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &413480552
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 413480549}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1a22a19b08231664dbe77ce2c8576d86, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Counter: {fileID: 1988423499}
-  CurrentPoints: 0
 --- !u!4 &413480553
 Transform:
   m_ObjectHideFlags: 0
@@ -399,6 +385,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &413480554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 413480549}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d64dc8d4cf43d394c9e2bd79f5ede4b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Counter: {fileID: 1988423499}
+  CurrentPoints: 0
 --- !u!4 &467653352 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 439020105658538470, guid: 56d968eac4fecf748bc86ec30a164807, type: 3}
