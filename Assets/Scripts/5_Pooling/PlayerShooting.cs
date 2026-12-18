@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class PlayerShooting : MonoBehaviour
 {
-    private Queue<Bullets> bulletQueue = new Queue<Bullets>();
+    public Queue<Bullets> bulletQueue = new Queue<Bullets>();
     public GameObject bullet; 
     private BulletPool pool;
 
@@ -55,9 +55,4 @@ public class PlayerShooting : MonoBehaviour
     }
 
 
-   
-
-
-
-
-}
+    }
