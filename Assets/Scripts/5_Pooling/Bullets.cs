@@ -16,7 +16,7 @@ public class Bullets : MonoBehaviour
         {
            collision.gameObject.SetActive(false);
             //HERE SHOULD BE CALLING THE POINTS THING TOO!!
-
+            Debug.Log("Yo I died what!");
        }
 
     }   
