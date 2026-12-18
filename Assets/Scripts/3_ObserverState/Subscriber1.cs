@@ -5,6 +5,7 @@ public class Subscriber1 : Observer
     private SImpelPoints OC;
     private bool IsObservedEventOn;
 
+    public GameObject p; 
 
 
     private void Start()
@@ -23,6 +24,7 @@ public class Subscriber1 : Observer
         {
 
             IsObservedEventOn = false;
+           
 
         }
 

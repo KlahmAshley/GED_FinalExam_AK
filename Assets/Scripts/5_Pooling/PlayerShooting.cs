@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class PlayerShooting : MonoBehaviour
+public class PlayerShooting : Singleton<PlayerShooting>
 {
     public Queue<Bullets> bulletQueue = new Queue<Bullets>();
     public GameObject bullet; 
